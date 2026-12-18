@@ -10,10 +10,13 @@ async function main() {
   const dbName = process.env.DB_NAME || 'repair_booking';
   const conn = await mysql.createConnection({
     host: process.env.DB_HOST || 'localhost',
+    port: process.env.DB_PORT || 3306,
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASSWORD || '',
+    database: dbName,
     multipleStatements: true
   });
+
 
   let sql = fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8');
   sql = sql.replace(/repair_booking/g, dbName);
