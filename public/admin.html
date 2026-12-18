@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel - Sewa-Sansar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Sewa-Sansar</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Admin Panel</h2>
+      <div id="message" class="alert"></div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tab-overview">Overview</button>
+        <button class="tab-btn" data-tab="tab-providers">Providers</button>
+        <button class="tab-btn" data-tab="tab-users">Users</button>
+        <button class="tab-btn" data-tab="tab-categories">Categories</button>
+        <button class="tab-btn" data-tab="tab-bookings">Bookings</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-overview">
+        <div class="stats" id="stats"></div>
+      </div>
+
+      <div class="tab-panel" id="tab-providers">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Business</th>
+                <th>Owner</th>
+                <th>City</th>
+                <th>Services</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="providerRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-users">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="userRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-categories">
+        <div class="card">
+          <h3 id="categoryFormTitle" style="margin-top:0">Add Category</h3>
+          <form id="categoryForm">
+            <input type="hidden" id="categoryId">
+            <div class="row">
+              <div><label for="cname">Name</label><input type="text" id="cname" required></div>
+              <div><label for="cdescription">Description</label><input type="text" id="cdescription"></div>
+            </div>
+            <div style="margin-top:14px">
+              <button type="submit">Save Category</button>
+              <button type="button" class="secondary" id="categoryReset">Clear</button>
+            </div>
+          </form>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="categoryRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-bookings">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Customer</th>
+                <th>Provider</th>
+                <th>Service</th>
+                <th>Date &amp; Time</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="bookingRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">Sewa-Sansar - Local Repair and Service Booking Platform</footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+
+</html>

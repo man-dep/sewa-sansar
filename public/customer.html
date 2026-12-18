@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Bookings - Sewa-Sansar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Sewa-Sansar</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>My Bookings</h2>
+      <div id="message" class="alert"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Provider</th>
+              <th>Date &amp; Time</th>
+              <th>Address</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="bookings"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Review window -->
+  <div class="modal-bg" id="reviewModal">
+    <div class="modal">
+      <h3>Rate this service</h3>
+      <div id="reviewMessage" class="alert"></div>
+      <form id="reviewForm">
+        <input type="hidden" id="reviewBookingId">
+        <label for="rating">Rating</label>
+        <select id="rating">
+          <option value="5">5 - Excellent</option>
+          <option value="4">4 - Good</option>
+          <option value="3">3 - Average</option>
+          <option value="2">2 - Poor</option>
+          <option value="1">1 - Very bad</option>
+        </select>
+        <label for="comment">Comment (optional)</label>
+        <textarea id="comment"></textarea>
+        <div style="margin-top:14px">
+          <button type="submit">Submit Review</button>
+          <button type="button" class="secondary" id="reviewCancel">Close</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">Sewa-Sansar - Local Repair and Service Booking Platform</footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/customer.js"></script>
+</body>
+
+</html>

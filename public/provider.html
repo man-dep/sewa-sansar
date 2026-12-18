@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provider - Sewa-Sansar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Sewa-Sansar</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div id="message" class="alert"></div>
+      <div id="profile"></div>
+
+      <div class="two-col">
+        <div>
+          <div class="card">
+            <h2>Services</h2>
+            <div id="services"></div>
+          </div>
+          <div class="card">
+            <h2>Customer Reviews</h2>
+            <div id="reviews"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h2>Working Hours</h2>
+            <div id="availability"></div>
+          </div>
+
+          <div class="card" id="bookingBox">
+            <h2>Book a Service</h2>
+            <div id="bookingNotice"></div>
+            <form id="bookingForm" style="display:none">
+              <div class="alert info" id="selectedService">Choose a service from the list.</div>
+              <input type="hidden" id="serviceId">
+              <label for="date">Date</label>
+              <input type="date" id="date" required>
+              <label for="time">Time</label>
+              <input type="time" id="time" required>
+              <label for="address">Your address (where the work is needed)</label>
+              <input type="text" id="address" required>
+              <label for="notes">Problem details (optional)</label>
+              <textarea id="notes"></textarea>
+              <button type="submit" class="full">Send Booking Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">Sewa-Sansar - Local Repair and Service Booking Platform</footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/provider-page.js"></script>
+</body>
+
+</html>

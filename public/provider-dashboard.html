@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provider Dashboard - Sewa-Sansar </title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Sewa-Sansar</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Provider Dashboard</h2>
+      <div id="statusBanner"></div>
+      <div id="message" class="alert"></div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tab-bookings">Booking Requests</button>
+        <button class="tab-btn" data-tab="tab-services">My Services</button>
+        <button class="tab-btn" data-tab="tab-availability">Working Hours</button>
+        <button class="tab-btn" data-tab="tab-profile">Business Profile</button>
+      </div>
+
+      <!-- Bookings -->
+      <div class="tab-panel active" id="tab-bookings">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Service</th>
+                <th>Date &amp; Time</th>
+                <th>Address / Notes</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="bookingRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="tab-panel" id="tab-services">
+        <div class="card">
+          <h3 id="serviceFormTitle" style="margin-top:0">Add a Service</h3>
+          <form id="serviceForm">
+            <input type="hidden" id="serviceId">
+            <div class="row">
+              <div><label for="title">Service title</label><input type="text" id="title" required></div>
+              <div><label for="category_id">Category</label><select id="category_id" required></select></div>
+            </div>
+            <div class="row">
+              <div><label for="price">Price (Rs.)</label><input type="number" id="price" min="0" step="1" required>
+              </div>
+              <div><label for="duration">Duration (minutes)</label><input type="number" id="duration" min="5" step="5"
+                  value="60" required></div>
+            </div>
+            <label for="sdescription">Description</label>
+            <textarea id="sdescription"></textarea>
+            <label class="inline-check"><input type="checkbox" id="active" checked> Visible to customers</label>
+            <div style="margin-top:14px">
+              <button type="submit">Save Service</button>
+              <button type="button" class="secondary" id="serviceReset">Clear</button>
+            </div>
+          </form>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Duration</th>
+                <th>Visible</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="serviceRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Availability -->
+      <div class="tab-panel" id="tab-availability">
+        <div class="card">
+          <p class="muted">Tick the days you work and set your hours. Customers can only book inside these times.</p>
+          <div id="availabilityRows"></div>
+          <button id="saveAvailability" style="margin-top:14px">Save Working Hours</button>
+        </div>
+      </div>
+
+      <!-- Profile -->
+      <div class="tab-panel" id="tab-profile">
+        <div class="card" style="max-width:560px">
+          <form id="profileForm">
+            <label for="business_name">Business name</label>
+            <input type="text" id="business_name" required>
+            <label for="phone">Phone</label>
+            <input type="text" id="phone">
+            <label for="city">City</label>
+            <input type="text" id="city" required>
+            <label for="address">Address</label>
+            <input type="text" id="address" required>
+            <label for="description">About your business</label>
+            <textarea id="description"></textarea>
+            <button type="submit">Save Profile</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">Sewa-Sansar - Local Repair and Service Booking Platform</footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/provider-dashboard.js"></script>
+</body>
+
+</html>

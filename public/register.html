@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register - Sewa-Sansar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Sewa-Sansar</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="card form-box">
+        <h2>Create an Account</h2>
+        <div id="message" class="alert"></div>
+        <form id="registerForm">
+          <label for="role">I am a</label>
+          <select id="role">
+            <option value="customer">Customer (I need a service)</option>
+            <option value="provider">Service Provider (I offer repair services)</option>
+          </select>
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+          <label for="phone">Phone</label>
+          <input type="text" id="phone">
+          <label for="password">Password (at least 6 characters)</label>
+          <input type="password" id="password" required minlength="6">
+
+          <div id="providerFields" style="display:none">
+            <label for="business_name">Business name</label>
+            <input type="text" id="business_name">
+            <label for="city">City</label>
+            <input type="text" id="city">
+            <label for="address">Shop / business address</label>
+            <input type="text" id="address">
+          </div>
+
+          <button type="submit">Register</button>
+        </form>
+        <p class="muted">Already registered? <a href="/login.html">Login</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">Sewa-Sansar - Local Repair and Service Booking Platform</footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/register.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LocalFix - Find Local Repair Services</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Sewa-Sansar</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Find a trusted local repair service</h1>
+      <p>Search providers near you, check their services and book online.</p>
+      <form id="searchForm" class="search-form">
+        <input type="text" id="search" placeholder="What do you need? e.g. laptop, tap leak">
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+        <input type="text" id="city" placeholder="City">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <h2 id="resultTitle">Service Providers</h2>
+      <div id="results" class="grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">Sewa-Sansar - Local Repair and Service Booking Platform</footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/index.js"></script>
+</body>
+
+</html>
